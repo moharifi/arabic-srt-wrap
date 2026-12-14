@@ -1,0 +1,18 @@
+{
+  "name": "arabic-srt-wrap",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Balance plain Arabic SRT subtitle lines by grapheme count without changing cue numbers or timestamps.",
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "bin": {
+    "arabic-srt-wrap": "./cli.js"
+  }
+}
